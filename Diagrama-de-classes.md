@@ -1,0 +1,1 @@
+![](https://github.com/joaoleite2/BrainRecycle/blob/main/diagrama%20de%20classes.png)
