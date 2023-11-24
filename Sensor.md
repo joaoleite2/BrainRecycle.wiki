@@ -45,3 +45,8 @@ Se o valor na varíavel for menor que 4, ela vai somar um valor a variável toda
 
 - E por ultimo, registra-se o evento com um delay normal:<br>
 ![Captura de tela 2023-11-24 163615](https://github.com/joaoleite2/BrainRecycle/assets/127262745/7866cd8a-72b1-4992-b1dd-41ea2a107462)
+
+## Vídeo do Sensor em execução:
+
+https://github.com/joaoleite2/BrainRecycle/assets/127262745/ca145721-da9d-4771-bacb-87860830efa6
+
